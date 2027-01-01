@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+PackageIdentifier: gt-dev.cddm
+PackageVersion: 4.16.11
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: cddm.exe
+    PortableCommandAlias: cddm
+  - RelativeFilePath: cddm-mcp.exe
+    PortableCommandAlias: cddm-mcp
+  - RelativeFilePath: cddm-lsp.exe
+    PortableCommandAlias: cddm-lsp
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://git.gt-web-dev.com/gt-dev/cddm/releases/download/v4.16.11/cddm-v4.16.11-x86_64-pc-windows-msvc.zip
+    InstallerSha256: 47D612B680C1F530D1B3E9AB2AD430636EA726F165FED9DE39CC9CCEA0DB5C38
+ManifestType: installer
+ManifestVersion: 1.9.0
